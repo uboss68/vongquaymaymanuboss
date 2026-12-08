@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popup Kết Quả Trúng Thưởng USDT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#070B19',
+        'on-surface': '#EEF0FF',
+        'surface-container-low': '#0D1326',
+        'on-surface-container-low': '#EEF0FF',
+        'surface-container': '#151B2B',
+        'on-surface-container': '#EEF0FF',
+        'surface-container-high': '#1E263D',
+        'on-surface-container-high': '#F6FDFF',
+        'on-surface-variant': '#A5ABBF',
+        'outline': '#2A3040',
+        'outline-variant': '#1E263D',
+        'primary': '#00DAF3',
+        'on-primary': '#001F24',
+        'primary-container': '#00363D',
+        'on-primary-container': '#9CF0FF',
+        'secondary': '#F0C04D',
+        'on-secondary': '#251A00',
+        'secondary-container': '#3F2E00',
+        'on-secondary-container': '#FFDF9D',
+        'telegram': '#229ED9',
+        'on-telegram': '#2E2E2E',
+        'zalo': '#0068FF',
+        'on-zalo': '#FFFFFF',
+        'error': '#FF897D',
+        'on-error': '#410002',
+        'success': '#00E5A3',
+        'on-success': '#002116',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;family=JetBrains+Mono:wght@600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes coinFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(4deg); }
+    }
+
+    .coin-float {
+      animation: coinFloat 2.8s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .coin-float { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased m-0 p-0">
+  <article data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="popup-title" aria-describedby="popup-desc popup-body" class="relative w-full p-gutter-xl rounded-xl bg-surface-container border-2 border-secondary text-on-surface shadow-[0_0_48px_rgba(240,192,77,0.3)] overflow-hidden">
+    <!-- Subtle celebratory radial glow -->
+    <div class="pointer-events-none absolute -top-16 left-1/2 -translate-x-1/2 w-64 h-64 rounded-full bg-secondary/15 blur-2xl" aria-hidden="true"></div>
+
+    <header class="relative flex items-start justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 id="popup-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-secondary">
+          CHÚC MỪNG BẠN!
+        </h2>
+        <p id="popup-desc" data-design-text-token="label-lg" class="font-label text-label-lg text-primary tracking-wider">
+          BẠN ĐÃ TRÚNG THƯỞNG
+        </p>
+      </div>
+      <button type="button" aria-label="Đóng thông báo" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-high text-on-surface border border-outline hover:border-primary cursor-pointer">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div id="popup-body" class="relative py-gutter-lg text-center flex flex-col items-center gap-gutter-md">
+      <div class="relative">
+        <div class="pointer-events-none absolute -inset-4 rounded-full bg-secondary/25 blur-xl" aria-hidden="true"></div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-XOuBm7ToIeI3EHf0W7VMGBPE-UKt-9D_NMENzAL8bTbClV2ODV1nzbTOfkf9lDiNSLUL-pnV3avVaUEJqsNz8Ave-pZ1nroqExtkBf1dNIWTv7SHLMEdpCwEn4UtGW2t0kL87vs4hZ0JfFLUgDyHUb0Kwpjtwn4EI1et5VSgI5JVxTjI8KAr49LCX_C6NlPc7s9bdnRcrDGmnv_Jksh40ApR2H-MAw1UdoQs4-cnIyHuD5gDyw" alt="Đồng xu USDT 3D" class="relative w-20 h-20 rounded-full object-cover border-2 border-secondary coin-float">
+      </div>
+      <p data-design-text-token="display-lg" class="font-display text-display-lg text-secondary tabular-nums drop-shadow-[0_0_16px_rgba(240,192,77,0.45)]">
+        1 USDT
+      </p>
+      <p class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-high border border-outline font-body text-body-md text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+        <span>SĐT tham gia:</span>
+        <span class="font-mono font-semibold text-primary tabular-nums">0912345678</span>
+      </p>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+        Chụp màn hình kết quả và gửi cho bộ phận hỗ trợ để xác nhận nhận thưởng.
+      </p>
+    </div>
+
+    <footer class="relative flex flex-col gap-gutter-sm">
+      <a href="https://t.me/VongquayUBOSS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm w-full px-gutter-lg py-gutter-md rounded-full bg-telegram text-on-telegram font-label text-label-lg shadow-[0_0_20px_rgba(34,158,217,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+        <span data-design-text-token="label-lg">GỬI ẢNH QUA TELEGRAM</span>
+      </a>
+      <a href="https://zalo.me/0936812654" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm w-full px-gutter-lg py-gutter-md rounded-full bg-zalo text-on-zalo font-label text-label-lg shadow-[0_0_20px_rgba(0,104,255,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-lg">GỬI ẢNH QUA ZALO</span>
+      </a>
+      <a href="https://t.me/VongquayUBOSS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm w-full px-gutter-lg py-gutter-md rounded-full bg-secondary text-on-secondary font-label text-label-lg shadow-[0_0_20px_rgba(240,192,77,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">redeem</span>
+        <span data-design-text-token="label-lg">NHẬN THÊM LƯỢT QUAY</span>
+      </a>
+    </footer>
+  </article>
+
+
+</body></html>
